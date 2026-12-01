@@ -54,12 +54,15 @@ python 0-3_all_model_test/run_plan_S_SC/S_SC_S5-8-0_initialSolverSkill+strictACC
 
 ## 引用
 
-arXiv 链接待补。
+[Zenodo 预印本](https://doi.org/10.5281/zenodo.24219124)
 
 ```bibtex
 @misc{zou2026sc2se,
   title = {From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning},
   author = {Zou, Rui and Zhu, Yutao and Wei, Mengqi and Wen, Ji-Rong},
-  year = {2026}
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24219124},
+  url = {https://doi.org/10.5281/zenodo.24219124}
 }
 ```

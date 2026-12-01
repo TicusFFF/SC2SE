@@ -52,12 +52,15 @@ Parts of the verification and correction code are adapted from ProgCo, and the s
 
 ## Citation
 
-arXiv link to be added.
+[Preprint on Zenodo](https://doi.org/10.5281/zenodo.24219124)
 
 ```bibtex
 @misc{zou2026sc2se,
   title = {From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning},
   author = {Zou, Rui and Zhu, Yutao and Wei, Mengqi and Wen, Ji-Rong},
-  year = {2026}
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24219124},
+  url = {https://doi.org/10.5281/zenodo.24219124}
 }
 ```
