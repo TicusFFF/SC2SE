@@ -52,7 +52,7 @@ Parts of the verification and correction code are adapted from ProgCo, and the s
 
 ## Citation
 
-[Preprint on Zenodo](https://doi.org/10.5281/zenodo.24219124)
+[Preprint on Zenodo](https://doi.org/10.5281/zenodo.24736226)
 
 ```bibtex
 @misc{zou2026sc2se,
@@ -60,7 +60,7 @@ Parts of the verification and correction code are adapted from ProgCo, and the s
   author = {Zou, Rui and Zhu, Yutao and Wei, Mengqi and Wen, Ji-Rong},
   year = {2026},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.24219124},
-  url = {https://doi.org/10.5281/zenodo.24219124}
+  doi = {10.5281/zenodo.24736226},
+  url = {https://doi.org/10.5281/zenodo.24736226}
 }
 ```
